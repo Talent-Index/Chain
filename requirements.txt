@@ -42,7 +42,7 @@ djangorestframework==3.16.0
 djangorestframework_simplejwt==5.5.0
 dnspython==2.7.0
 docxcompose==1.4.0
-docxtpl==0.20.0
+docform>=1.1.0
 eth-account==0.13.7
 eth-hash==0.7.1
 eth-keyfile==0.8.1
